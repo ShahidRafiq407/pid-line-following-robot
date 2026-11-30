@@ -19,6 +19,16 @@ flowchart TD
 - The firmware separates sensor processing, PID correction, motor control, and route logic.
 - PWM motor commands allow the robot to correct its heading as the line moves away from the center of the sensor array.
 
+## Components
+
+| Component | Use | Verified model or detail |
+| --- | --- | --- |
+| Arduino-compatible controller | Reads track sensors and computes PID steering | The sketch does not identify the physical board revision. |
+| Five digital line sensors | Observe track position across the chassis | Individual left/center/right input pins. Exact sensor module is undocumented. |
+| Two DC drive motors and driver | Provide differential steering | Separate PWM and direction signals for both sides. Driver model is undocumented. |
+| SSD1306 OLED | Displays route selection and progress | 128 × 64 over default I²C bus, address 0x3C. |
+| Three push buttons | Select the route and menu actions | Internal pull-ups in the sketch. |
+
 ## Pin assignments
 
 | Board | Signal | Pin | Notes |
@@ -55,3 +65,7 @@ flowchart TD
 - [source/firmware/line_follower_robot/Routing.ino](source/firmware/line_follower_robot/Routing.ino)
 - [source/firmware/line_follower_robot/Sensors_PID.ino](source/firmware/line_follower_robot/Sensors_PID.ino)
 - [source/firmware/line_follower_robot/line_follower_robot.ino](source/firmware/line_follower_robot/line_follower_robot.ino)
+
+## Release notes
+
+- Hardware details follow Main_Tab.ino.ino and its companion Arduino tabs.
