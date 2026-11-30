@@ -18,3 +18,40 @@ flowchart TD
 
 - The firmware separates sensor processing, PID correction, motor control, and route logic.
 - PWM motor commands allow the robot to correct its heading as the line moves away from the center of the sensor array.
+
+## Pin assignments
+
+| Board | Signal | Pin | Notes |
+| --- | --- | --- | --- |
+| Arduino sketch labels | Right motor forward | D6 | Direction signal. |
+| Arduino sketch labels | Right motor reverse | D4 | Direction signal. |
+| Arduino sketch labels | Left motor forward | D3 | Direction signal. |
+| Arduino sketch labels | Left motor reverse | D2 | Direction signal. |
+| Arduino sketch labels | Right motor PWM | D9 | Speed command. |
+| Arduino sketch labels | Left motor PWM | D10 | Speed command. |
+| Arduino sketch labels | Left outer sensor | D8 | Input. |
+| Arduino sketch labels | Left inner sensor | D5 | Input. |
+| Arduino sketch labels | Center sensor | D11 | Input. |
+| Arduino sketch labels | Right inner sensor | D12 | Input. |
+| Arduino sketch labels | Right outer sensor | A0 | Analog-labeled header used as digital input. |
+| Arduino sketch labels | Up button | D7 | Uses INPUT_PULLUP. |
+| Arduino sketch labels | Select button | A2 | Analog-labeled header used as digital input with pull-up. |
+| Arduino sketch labels | Down button | A3 | Analog-labeled header used as digital input with pull-up. |
+
+## Setup and verification
+
+1. Open the bundled Arduino sketch with its three companion tabs. Install the Adafruit GFX and Adafruit SSD1306 libraries used by the main tab.
+2. Confirm GPIO numbering for the board in use. Test each sensor and the route-selection buttons with the motor drive disconnected.
+3. Verify left and right motor commands with the chassis supported, then test the steering response and route selection on a marked track.
+
+## Configuration notes
+
+- Pin reference: Main_Tab.ino.ino, SHA-256 prefix 77a1f1177152. The physical Arduino model is not identified by this sketch.
+- The SSD1306 display uses the selected board’s default Wire bus at I²C address 0x3C. The sketch does not override the I²C pin numbers.
+
+## Source files
+
+- [source/firmware/line_follower_robot/Motors.ino](source/firmware/line_follower_robot/Motors.ino)
+- [source/firmware/line_follower_robot/Routing.ino](source/firmware/line_follower_robot/Routing.ino)
+- [source/firmware/line_follower_robot/Sensors_PID.ino](source/firmware/line_follower_robot/Sensors_PID.ino)
+- [source/firmware/line_follower_robot/line_follower_robot.ino](source/firmware/line_follower_robot/line_follower_robot.ino)
