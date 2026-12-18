@@ -2,7 +2,7 @@
 
 Arduino firmware for a differential-drive robot that follows a marked line by adjusting the speed of its two motors.
 
-**Full build guide:** wiring, parts list, firmware notes and bench photos are in the [complete PID Line-Following Robot guide on SMB Robotics](https://smbrobotic.com/robotics-build-guides/pid-line-following-robot/).
+**Full build guide:** wiring, parts list, firmware notes and bench photos are in the [complete PID Line-Following Robot guide on SMB Robotics](https://smbrobotic.com/robotics-build-guides/pid-line-follower-robot/).
 
 **Stage** · Firmware implemented
 
