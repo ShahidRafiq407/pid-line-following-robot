@@ -2,6 +2,8 @@
 
 Arduino firmware for a differential-drive robot that follows a marked line by adjusting the speed of its two motors.
 
+**Full build guide:** wiring, parts list, firmware notes and bench photos are in the [complete PID Line-Following Robot guide on SMB Robotics](https://smbrobotic.com/robotics-build-guides/pid-line-following-robot/).
+
 **Stage** · Firmware implemented
 
 ## System overview
@@ -69,3 +71,7 @@ flowchart TD
 ## Release notes
 
 - Hardware details follow Main_Tab.ino.ino and its companion Arduino tabs.
+
+## Built by SMB Robotics
+
+This project was built and tested by [SMB Robotics](https://smbrobotic.com/), an engineering team in Pakistan. Browse more open builds in our [ESP32 project ideas we have actually built](https://smbrobotic.com/esp32-project-ideas/). Need a custom version? See our [custom robotics services](https://smbrobotic.com/custom-robotics-services/) and [custom PCB design services](https://smbrobotic.com/custom-pcb-design-services/).
